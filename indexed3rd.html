@@ -1,0 +1,1600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SBMT Cutting Tools | Shree Balaji Machine Tools – Ajmer, Rajasthan</title>
+<meta name="description" content="Manufacturers of Granite Cutting Machines, Sandstone Block Cutters, Line Polishing Machines & Wire Saw Machines. 7+ years of excellence from Ajmer, Rajasthan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0d1b2e;
+    --navy-light: #152742;
+    --gold: #c9922a;
+    --gold-light: #e8b44e;
+    --gold-pale: #fdf4e3;
+    --steel: #2e4a70;
+    --steel-light: #3a5f8a;
+    --cream: #faf8f4;
+    --text-dark: #111827;
+    --text-mid: #4b5563;
+    --text-light: #6b7280;
+    --white: #ffffff;
+    --border: rgba(201, 146, 42, 0.2);
+    --shadow-lg: 0 20px 60px rgba(13,27,46,0.18);
+    --shadow-card: 0 4px 24px rgba(13,27,46,0.10);
+    --radius: 12px;
+    --radius-lg: 20px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ===== NAVBAR ===== */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background: rgba(13,27,46,0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,146,42,0.25);
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+  }
+
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+  }
+
+  .nav-logo-circle {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--navy);
+    flex-shrink: 0;
+  }
+
+  .nav-brand-text { line-height: 1.2; }
+  .nav-brand-name {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 17px;
+    color: var(--white);
+    display: block;
+  }
+  .nav-brand-sub {
+    font-size: 11px;
+    color: var(--gold-light);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    display: block;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+  }
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+
+  .nav-cta {
+    background: var(--gold);
+    color: var(--navy) !important;
+    padding: 9px 22px;
+    border-radius: 6px;
+    font-weight: 600 !important;
+    transition: background 0.2s, transform 0.15s !important;
+    color: var(--navy) !important;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; transform: translateY(-1px); color: var(--navy) !important; }
+
+  .hamburger { display: none; cursor: pointer; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: #fff; margin: 5px 0; border-radius: 2px; transition: 0.3s; }
+
+  /* ===== HERO ===== */
+  #hero {
+    min-height: 100vh;
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 100px 5% 60px;
+  }
+
+  .hero-bg-pattern {
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 70% 50%, rgba(201,146,42,0.08) 0%, transparent 60%),
+      radial-gradient(circle at 10% 80%, rgba(46,74,112,0.4) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .hero-grid-lines {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(201,146,42,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,146,42,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 660px;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(201,146,42,0.15);
+    border: 1px solid rgba(201,146,42,0.4);
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 7px 16px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+  }
+
+  .hero-badge i { font-size: 14px; }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5.5vw, 68px);
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1.08;
+    margin-bottom: 24px;
+  }
+
+  .hero-title span {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-desc {
+    font-size: 17px;
+    color: rgba(255,255,255,0.65);
+    max-width: 540px;
+    margin-bottom: 40px;
+    line-height: 1.7;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 56px;
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+  .btn-outline {
+    border: 1.5px solid rgba(255,255,255,0.3);
+    color: var(--white);
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 15px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .btn-outline:hover { border-color: var(--gold); background: rgba(201,146,42,0.1); }
+
+  .hero-stats {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .hero-stat { text-align: left; }
+  .hero-stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--gold);
+    display: block;
+    line-height: 1;
+  }
+  .hero-stat-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-top: 4px;
+    display: block;
+  }
+
+  .hero-visual {
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 420px;
+    opacity: 0.9;
+  }
+
+  .hero-machine-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(201,146,42,0.2);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    backdrop-filter: blur(4px);
+  }
+
+  .hero-machine-img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    opacity: 0.85;
+  }
+
+  .hero-machine-info {
+    padding: 20px 24px;
+    border-top: 1px solid rgba(201,146,42,0.2);
+  }
+
+  .hero-machine-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    color: var(--white);
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .hero-machine-price {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--gold);
+  }
+  .hero-machine-tag {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  /* ===== SECTION COMMON ===== */
+  section { padding: 90px 5%; }
+
+  .section-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    background: var(--gold-pale);
+    padding: 5px 14px;
+    border-radius: 100px;
+    margin-bottom: 16px;
+    border: 1px solid rgba(201,146,42,0.3);
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 3.5vw, 44px);
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.15;
+    margin-bottom: 14px;
+  }
+
+  .section-sub {
+    font-size: 16px;
+    color: var(--text-mid);
+    max-width: 560px;
+    line-height: 1.7;
+  }
+
+  .section-head { margin-bottom: 56px; }
+
+  /* ===== WHY US ===== */
+  #why {
+    background: var(--white);
+  }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 28px;
+  }
+
+  .why-card {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 36px 28px;
+    transition: transform 0.25s, box-shadow 0.25s;
+    position: relative;
+    overflow: hidden;
+  }
+  .why-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    opacity: 0;
+    transition: opacity 0.25s;
+  }
+  .why-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-card); }
+  .why-card:hover::before { opacity: 1; }
+
+  .why-icon {
+    width: 54px;
+    height: 54px;
+    background: var(--navy);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  .why-icon i { font-size: 22px; color: var(--gold); }
+
+  .why-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+  .why-card p {
+    font-size: 14px;
+    color: var(--text-mid);
+    line-height: 1.65;
+  }
+
+  /* ===== PRODUCTS ===== */
+  #products { background: var(--cream); }
+
+  .product-filter {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+
+  .filter-btn {
+    padding: 8px 20px;
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    border: 1.5px solid var(--border);
+    background: var(--white);
+    color: var(--text-mid);
+    transition: all 0.2s;
+  }
+  .filter-btn.active, .filter-btn:hover {
+    background: var(--navy);
+    color: var(--gold-light);
+    border-color: var(--navy);
+  }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 28px;
+  }
+
+  .prod-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.07);
+    transition: transform 0.25s, box-shadow 0.25s;
+    display: flex;
+    flex-direction: column;
+  }
+  .prod-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+
+  .prod-img-wrap {
+    position: relative;
+    overflow: hidden;
+    height: 220px;
+    background: #f0ede7;
+  }
+  .prod-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+  }
+  .prod-card:hover .prod-img-wrap img { transform: scale(1.06); }
+
+  .prod-category-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: var(--navy);
+    color: var(--gold-light);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 100px;
+  }
+
+  .prod-body {
+    padding: 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .prod-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.3;
+  }
+
+  .prod-specs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .prod-spec-tag {
+    background: var(--gold-pale);
+    color: #7a5c1e;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 3px 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(201,146,42,0.25);
+  }
+
+  .prod-price {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--gold);
+    margin-top: auto;
+    padding-top: 6px;
+    border-top: 1px solid rgba(0,0,0,0.06);
+  }
+  .prod-price span { font-size: 13px; color: var(--text-light); font-weight: 400; }
+
+  .prod-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 4px;
+  }
+
+  .btn-enquire {
+    flex: 1;
+    background: var(--navy);
+    color: var(--white);
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+  .btn-enquire:hover { background: var(--steel); }
+
+  .btn-wa {
+    background: #25d366;
+    color: var(--white);
+    border: none;
+    padding: 11px 14px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+  }
+  .btn-wa:hover { background: #1db954; }
+
+  /* ===== LEAD BANNER ===== */
+  #lead-banner {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--steel) 100%);
+    padding: 70px 5%;
+    position: relative;
+    overflow: hidden;
+  }
+  #lead-banner::before {
+    content: '';
+    position: absolute;
+    right: -100px;
+    top: -100px;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: rgba(201,146,42,0.07);
+    pointer-events: none;
+  }
+
+  .banner-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 2;
+  }
+
+  .banner-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(24px, 3vw, 40px);
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 10px;
+  }
+  .banner-text p {
+    font-size: 16px;
+    color: rgba(255,255,255,0.65);
+  }
+
+  .banner-form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .banner-form input {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: var(--white);
+    padding: 13px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'DM Sans', sans-serif;
+    width: 220px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .banner-form input::placeholder { color: rgba(255,255,255,0.45); }
+  .banner-form input:focus { border-color: var(--gold); }
+  .banner-form button {
+    background: var(--gold);
+    color: var(--navy);
+    border: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    transition: background 0.2s;
+  }
+  .banner-form button:hover { background: var(--gold-light); }
+
+  /* ===== ABOUT ===== */
+  #about { background: var(--white); }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+  }
+
+  .about-img-stack {
+    position: relative;
+    height: 460px;
+  }
+  .about-img-main {
+    position: absolute;
+    width: 80%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    top: 0;
+    left: 0;
+    box-shadow: var(--shadow-lg);
+  }
+  .about-img-accent {
+    position: absolute;
+    width: 55%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    bottom: 0;
+    right: 0;
+    border: 5px solid var(--white);
+    box-shadow: var(--shadow-card);
+  }
+  .about-years-badge {
+    position: absolute;
+    top: 24px;
+    right: 0;
+    background: var(--gold);
+    color: var(--navy);
+    border-radius: 14px;
+    padding: 18px 22px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(201,146,42,0.35);
+  }
+  .about-years-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 800;
+    display: block;
+    line-height: 1;
+  }
+  .about-years-text {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    display: block;
+    margin-top: 4px;
+  }
+
+  .about-points { margin-top: 28px; }
+  .about-point {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  .about-point-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: var(--gold-pale);
+    border: 1px solid rgba(201,146,42,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .about-point-icon i { font-size: 16px; color: var(--gold); }
+  .about-point-text h4 { font-size: 15px; font-weight: 600; color: var(--navy); margin-bottom: 3px; }
+  .about-point-text p { font-size: 13px; color: var(--text-mid); }
+
+  /* ===== TESTIMONIALS ===== */
+  #reviews { background: var(--cream); }
+
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+  .review-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    border: 1px solid rgba(0,0,0,0.06);
+    transition: transform 0.2s;
+  }
+  .review-card:hover { transform: translateY(-4px); }
+
+  .review-stars { color: var(--gold); font-size: 14px; margin-bottom: 14px; }
+
+  .review-text {
+    font-size: 14px;
+    color: var(--text-mid);
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-style: italic;
+  }
+
+  .review-author { display: flex; align-items: center; gap: 12px; }
+  .review-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+  .review-name { font-weight: 600; font-size: 14px; color: var(--navy); }
+  .review-location { font-size: 12px; color: var(--text-light); }
+
+  /* ===== CONTACT ===== */
+  #contact { background: var(--navy); }
+  #contact .section-title { color: var(--white); }
+  #contact .section-sub { color: rgba(255,255,255,0.6); }
+  #contact .section-label { background: rgba(201,146,42,0.2); border-color: rgba(201,146,42,0.4); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+
+  .contact-info { display: flex; flex-direction: column; gap: 20px; margin-top: 8px; }
+  .contact-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .contact-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: rgba(201,146,42,0.15);
+    border: 1px solid rgba(201,146,42,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .contact-icon i { font-size: 18px; color: var(--gold); }
+  .contact-item-label { font-size: 12px; color: rgba(255,255,255,0.45); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 3px; }
+  .contact-item-val { font-size: 15px; color: var(--white); font-weight: 500; }
+
+  .contact-form {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: var(--radius-lg);
+    padding: 36px;
+  }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-group { margin-bottom: 18px; }
+  .form-group label {
+    display: block;
+    font-size: 12px;
+    color: rgba(255,255,255,0.55);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 8px;
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px;
+    color: var(--white);
+    font-size: 14px;
+    font-family: 'DM Sans', sans-serif;
+    padding: 12px 16px;
+    outline: none;
+    transition: border-color 0.2s;
+    appearance: none;
+  }
+  .form-group input::placeholder,
+  .form-group textarea::placeholder { color: rgba(255,255,255,0.3); }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus { border-color: var(--gold); }
+  .form-group select option { background: var(--navy); color: var(--white); }
+  .form-group textarea { resize: vertical; min-height: 100px; }
+
+  .form-submit {
+    width: 100%;
+    background: var(--gold);
+    color: var(--navy);
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    transition: background 0.2s;
+  }
+  .form-submit:hover { background: var(--gold-light); }
+
+  .form-note {
+    text-align: center;
+    font-size: 12px;
+    color: rgba(255,255,255,0.35);
+    margin-top: 12px;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #07101f;
+    padding: 50px 5% 28px;
+    border-top: 1px solid rgba(201,146,42,0.15);
+  }
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+  .footer-brand { max-width: 300px; }
+  .footer-brand p { font-size: 13px; color: rgba(255,255,255,0.4); margin-top: 14px; line-height: 1.7; }
+
+  .footer-links h4 {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  .footer-links ul { list-style: none; }
+  .footer-links li { margin-bottom: 10px; }
+  .footer-links a {
+    font-size: 13px;
+    color: rgba(255,255,255,0.45);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .footer-links a:hover { color: var(--gold-light); }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.07);
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: gap;
+    gap: 12px;
+  }
+  .footer-bottom p { font-size: 12px; color: rgba(255,255,255,0.3); }
+
+  .footer-socials { display: flex; gap: 12px; }
+  .footer-social-link {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.5);
+    font-size: 14px;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+  }
+  .footer-social-link:hover { background: var(--gold); color: var(--navy); }
+
+  /* ===== FLOAT BUTTONS ===== */
+  .float-buttons {
+    position: fixed;
+    bottom: 28px;
+    right: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 999;
+  }
+  .float-btn {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+  }
+  .float-btn:hover { transform: scale(1.1); }
+  .float-wa { background: #25d366; color: #fff; }
+  .float-call { background: var(--gold); color: var(--navy); font-size: 20px; }
+
+  /* ===== SUCCESS MSG ===== */
+  .success-msg {
+    background: rgba(37,211,102,0.15);
+    border: 1px solid rgba(37,211,102,0.4);
+    color: #6ee7a0;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+    display: none;
+  }
+
+  /* ===== MOBILE ===== */
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hamburger { display: block; }
+    .hero-visual { display: none; }
+    .hero-content { max-width: 100%; }
+    .about-grid, .contact-grid { grid-template-columns: 1fr; }
+    .about-img-stack { height: 280px; }
+    .about-img-main { width: 100%; }
+    .about-img-accent { display: none; }
+    .about-years-badge { top: 10px; right: 10px; }
+    .form-row { grid-template-columns: 1fr; }
+    .banner-inner { flex-direction: column; }
+    .banner-form { flex-direction: column; width: 100%; }
+    .banner-form input { width: 100%; }
+    .footer-top { flex-direction: column; }
+    section { padding: 60px 5%; }
+  }
+
+  /* Animations */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#hero" class="nav-brand">
+    <div class="nav-logo-circle">SB</div>
+    <div class="nav-brand-text">
+      <span class="nav-brand-name">Shree Balaji</span>
+      <span class="nav-brand-sub">Machine Tools · Est. 2008</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-grid-lines"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <i class="fas fa-industry"></i>
+      India's Trusted Stone Processing Machinery Maker
+    </div>
+    <h1 class="hero-title">
+      Precision Built.<br>
+      <span>Stone Cut Perfect.</span>
+    </h1>
+    <p class="hero-desc">
+      Manufacturers of Granite Cutting Machines, Sandstone Block Cutters,
+      Line Polishing Machines & Wire Saw Machines — crafted for performance,
+      built to last. Serving industries across India since 2008.
+    </p>
+    <div class="hero-actions">
+      <a href="#products" class="btn-primary">
+        <i class="fas fa-th"></i> Explore Products
+      </a>
+      <a href="https://wa.me/917942964944?text=Hi%2C%20I%20am%20interested%20in%20your%20machines.%20Please%20share%20details." class="btn-outline" target="_blank">
+        <i class="fab fa-whatsapp"></i> WhatsApp Us
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="hero-stat-num">17+</span>
+        <span class="hero-stat-label">Years of Experience</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num">200+</span>
+        <span class="hero-stat-label">Machines Delivered</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num">4.0★</span>
+        <span class="hero-stat-label">IndiaMart Rating</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num">93%</span>
+        <span class="hero-stat-label">Response Rate</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-machine-card">
+      <img
+        src="https://5.imimg.com/data5/SELLER/Default/2021/7/YM/NW/XC/78507994/electrically-operated-stone-line-polishing-machine-for-granite-250x250.jpeg"
+        alt="Line Polishing Machine for Granite"
+        class="hero-machine-img"
+        onerror="this.style.display='none'"
+      >
+      <div class="hero-machine-info">
+        <div class="hero-machine-name">Line Polishing Machine for Granite</div>
+        <div class="hero-machine-price">₹ 65,00,000 <span style="font-size:13px;color:rgba(255,255,255,0.4);font-weight:400;">/Unit</span></div>
+        <div class="hero-machine-tag">Fully Automatic · SBMT Brand</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="section-head fade-in">
+    <span class="section-label">Why Choose SBMT</span>
+    <h2 class="section-title">Built for Industry.<br>Trusted Across India.</h2>
+    <p class="section-sub">From small workshops to large manufacturing units — our machines are engineered for heavy-duty, long-life performance at every price point.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card fade-in">
+      <div class="why-icon"><i class="fas fa-cog"></i></div>
+      <h3>17+ Years Manufacturing</h3>
+      <p>Established in 2008, we bring deep expertise in stone processing machinery — granite, sandstone, and more.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon"><i class="fas fa-medal"></i></div>
+      <h3>SBMT Brand Quality</h3>
+      <p>All machines manufactured under our own SBMT brand — Mild Steel & Cast Iron options with color-coated finish.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon"><i class="fas fa-rupee-sign"></i></div>
+      <h3>Factory Direct Pricing</h3>
+      <p>No middleman. Buy directly from the manufacturer and save significantly on every machine purchase.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon"><i class="fas fa-headset"></i></div>
+      <h3>93% Response Rate</h3>
+      <p>Quick replies, transparent communication and dedicated after-sales support — we're here when you need us.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon"><i class="fas fa-map-marker-alt"></i></div>
+      <h3>Pan-India Delivery</h3>
+      <p>We supply machines to customers across Rajasthan, Maharashtra, Andhra Pradesh, Haryana, and more states.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon"><i class="fas fa-tools"></i></div>
+      <h3>Fully & Semi-Auto Options</h3>
+      <p>Choose between fully automatic and semi-automatic variants to match your production scale and budget.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="section-head fade-in">
+    <span class="section-label">Our Products</span>
+    <h2 class="section-title">Complete Range of Stone<br>Processing Machines</h2>
+    <p class="section-sub">From wire saws to multi-blade granite cutters — we manufacture the full spectrum of stone industry machinery.</p>
+  </div>
+
+  <div class="product-filter fade-in">
+    <button class="filter-btn active" onclick="filterProducts('all', this)">All Machines</button>
+    <button class="filter-btn" onclick="filterProducts('granite', this)">Granite Cutting</button>
+    <button class="filter-btn" onclick="filterProducts('sandstone', this)">Sandstone</button>
+    <button class="filter-btn" onclick="filterProducts('polish', this)">Polishing</button>
+    <button class="filter-btn" onclick="filterProducts('other', this)">Other</button>
+  </div>
+
+  <div class="products-grid" id="productsGrid">
+    <!-- Products injected by JS -->
+  </div>
+</section>
+
+<!-- LEAD CAPTURE BANNER -->
+<div id="lead-banner">
+  <div class="banner-inner">
+    <div class="banner-text">
+      <h2>Get a Free Quote in 24 Hours</h2>
+      <p>Tell us your requirement. We'll send detailed specs and best pricing.</p>
+    </div>
+    <div class="banner-form">
+      <input type="text" id="ql-name" placeholder="Your Name" />
+      <input type="tel" id="ql-phone" placeholder="Phone Number" />
+      <button onclick="quickLead()">Send Enquiry →</button>
+    </div>
+  </div>
+  <p id="ql-success" style="text-align:center;color:#6ee7a0;margin-top:16px;display:none;font-size:14px;">✓ Thank you! We'll call you within 24 hours.</p>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-img-stack fade-in">
+      <img
+        src="https://5.imimg.com/data5/SELLER/Default/2021/7/AE/IK/EM/78507994/5-blade-pipe-base-granite-multi-cutter-250x250.jpeg"
+        alt="5 Blade Granite Multi Cutter Machine at SBMT"
+        class="about-img-main"
+        onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22380%22><rect fill=%22%23152742%22 width=%22400%22 height=%22380%22/><text fill=%22%23c9922a%22 font-size=%2218%22 x=%2250%%25%22 y=%2250%%25%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22>SBMT Machine</text></svg>'"
+      >
+      <img
+        src="https://5.imimg.com/data5/GS/OS/BG/SELLER-78507994/electrically-operated-sand-stone-block-cutting-machine-250x250.jpg"
+        alt="Sandstone Block Cutting Machine"
+        class="about-img-accent"
+        onerror="this.style.display='none'"
+      >
+      <div class="about-years-badge">
+        <span class="about-years-num">17</span>
+        <span class="about-years-text">Years Strong</span>
+      </div>
+    </div>
+
+    <div class="fade-in">
+      <span class="section-label">About Us</span>
+      <h2 class="section-title">Shree Balaji Machine Tools, Ajmer</h2>
+      <p class="section-sub" style="margin-bottom:0;">Established in 2008 by J. Sharma, SBMT is a leading manufacturer of stone cutting and polishing machinery based in Ajmer, Rajasthan. With GST registration and verified IndiaMart presence, we supply industries across India.</p>
+
+      <div class="about-points">
+        <div class="about-point">
+          <div class="about-point-icon"><i class="fas fa-certificate"></i></div>
+          <div class="about-point-text">
+            <h4>GST Registered & Verified</h4>
+            <p>Fully compliant, GST-registered manufacturer. Proper invoicing for B2B buyers.</p>
+          </div>
+        </div>
+        <div class="about-point">
+          <div class="about-point-icon"><i class="fas fa-industry"></i></div>
+          <div class="about-point-text">
+            <h4>In-House Manufacturing</h4>
+            <p>All machines manufactured at our own facility in Ajmer. Full quality control at every stage.</p>
+          </div>
+        </div>
+        <div class="about-point">
+          <div class="about-point-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="about-point-text">
+            <h4>Owner Direct Contact</h4>
+            <p>Talk directly to J. Sharma for bulk orders, custom builds, and pricing negotiations.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:14px;margin-top:32px;flex-wrap:wrap;">
+        <a href="tel:+917942964944" class="btn-primary">
+          <i class="fas fa-phone"></i> +91 79429 64944
+        </a>
+        <a href="https://www.indiamart.com/shree-balaji-machine-tools/" class="btn-outline" target="_blank" style="color:var(--navy);border-color:rgba(13,27,46,0.3);">
+          View IndiaMart Profile
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="section-head fade-in">
+    <span class="section-label">Customer Reviews</span>
+    <h2 class="section-title">What Our Buyers Say</h2>
+    <p class="section-sub">Rated 4.0 ★ on IndiaMart with 7 verified reviews. Here's what our customers across India have experienced.</p>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card fade-in">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Very good quality stone cutting machine. Delivery was on time and the machine is working perfectly. Highly recommend Shree Balaji Machine Tools."</p>
+      <div class="review-author">
+        <div class="review-avatar">KP</div>
+        <div>
+          <div class="review-name">KALYAN</div>
+          <div class="review-location">Palmaner, Andhra Pradesh · Jan 2025</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card fade-in">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"We ordered the block cutting machine and the quality is excellent. Mr. Sharma was very cooperative throughout the process. Best price in the market."</p>
+      <div class="review-author">
+        <div class="review-avatar">SS</div>
+        <div>
+          <div class="review-name">Sharwan Singh</div>
+          <div class="review-location">Ajmer, Rajasthan · Nov 2021</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card fade-in">
+      <div class="review-stars">★★★★☆</div>
+      <p class="review-text">"Purchased the Wire Saw Machine. Works great for our granite processing unit. Good response from the team before purchase."</p>
+      <div class="review-author">
+        <div class="review-avatar">NJ</div>
+        <div>
+          <div class="review-name">Naman Jangid</div>
+          <div class="review-location">Jaipur, Rajasthan · Feb 2026</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card fade-in">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Line polishing machine is superb. Fully automatic, smooth operation. After-sales support from SBMT is also very good."</p>
+      <div class="review-author">
+        <div class="review-avatar">ZU</div>
+        <div>
+          <div class="review-name">Zahir Uddin</div>
+          <div class="review-location">Ramganj Mandi, Rajasthan · Apr 2021</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card fade-in">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Excellent machine quality and pricing. Satisfied with the Automatic Granite Cutting Machine. Will order again for our second unit."</p>
+      <div class="review-author">
+        <div class="review-avatar">PG</div>
+        <div>
+          <div class="review-name">PS GRANITE</div>
+          <div class="review-location">Islampur, Maharashtra · May 2020</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card fade-in">
+      <div class="review-stars">★★★★☆</div>
+      <p class="review-text">"Good build quality on the jib crane. Fair pricing. Response was prompt. Would recommend for Rajasthan-based buyers especially."</p>
+      <div class="review-author">
+        <div class="review-avatar">DK</div>
+        <div>
+          <div class="review-name">Dharmender</div>
+          <div class="review-location">Faridabad, Haryana · Jan 2020</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="fade-in">
+      <span class="section-label">Contact Us</span>
+      <h2 class="section-title" style="color:#fff;">Let's Discuss<br>Your Requirement</h2>
+      <p class="section-sub">Call us, WhatsApp us or fill the form — we respond within hours. Custom machine builds also available on request.</p>
+
+      <div class="contact-info" style="margin-top:36px;">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div>
+            <div class="contact-item-label">Phone / WhatsApp</div>
+            <div class="contact-item-val">+91 79429 64944</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <div class="contact-item-label">Location</div>
+            <div class="contact-item-val">Ajmer, Rajasthan, India</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-user-tie"></i></div>
+          <div>
+            <div class="contact-item-label">Owner</div>
+            <div class="contact-item-val">J. Sharma</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <div class="contact-item-label">Response Time</div>
+            <div class="contact-item-val">93% – Usually within a few hours</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form fade-in">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name *</label>
+          <input type="text" id="cf-name" placeholder="Full name" />
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" id="cf-phone" placeholder="+91 XXXXX XXXXX" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="cf-email" placeholder="your@email.com" />
+      </div>
+      <div class="form-group">
+        <label>Product You're Interested In</label>
+        <select id="cf-product">
+          <option value="">Select a product...</option>
+          <option>Line Polishing Machine for Granite</option>
+          <option>5 Blade Pipe Base Granite Multi Cutter</option>
+          <option>Single Blade Granite Block Cutter</option>
+          <option>20 Feet Granite Single Cutter Machine</option>
+          <option>Sandstone Block Cutting Machine</option>
+          <option>Sandstone Cutting Single Pillar Machine</option>
+          <option>Wire Saw Machine</option>
+          <option>Gantry Crane</option>
+          <option>Cast Iron Castings</option>
+          <option>Other / Custom Requirement</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Your Message / Requirement</label>
+        <textarea id="cf-msg" placeholder="Tell us about your production requirements, quantity, and any customizations..."></textarea>
+      </div>
+      <button class="form-submit" onclick="submitEnquiry()">
+        <i class="fas fa-paper-plane"></i> Send My Enquiry
+      </button>
+      <div class="success-msg" id="form-success">
+        ✓ Enquiry sent! Our team will contact you within 24 hours.
+      </div>
+      <p class="form-note">Or call directly: +91 79429 64944 · WhatsApp also available</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-brand" style="margin-bottom:14px;">
+        <div class="nav-logo-circle">SB</div>
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">Shree Balaji Machine Tools</span>
+          <span class="nav-brand-sub">Ajmer, Rajasthan · Est. 2008</span>
+        </div>
+      </div>
+      <p>India's trusted manufacturer of stone cutting and polishing machinery. Granite cutters, sandstone machines, wire saws and more — factory direct pricing.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#products">Granite Cutting Machines</a></li>
+        <li><a href="#products">Sandstone Block Cutters</a></li>
+        <li><a href="#products">Line Polishing Machines</a></li>
+        <li><a href="#products">Wire Saw Machines</a></li>
+        <li><a href="#products">Gantry Cranes</a></li>
+        <li><a href="#products">Cast Iron Castings</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#reviews">Customer Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://www.indiamart.com/shree-balaji-machine-tools/" target="_blank">IndiaMart Profile</a></li>
+        <li><a href="tel:+917942964944">+91 79429 64944</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Shree Balaji Machine Tools, Ajmer. All Rights Reserved.</p>
+    <div class="footer-socials">
+      <a href="https://wa.me/917942964944" class="footer-social-link" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.indiamart.com/shree-balaji-machine-tools/" class="footer-social-link" target="_blank"><i class="fas fa-store"></i></a>
+      <a href="tel:+917942964944" class="footer-social-link"><i class="fas fa-phone"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="float-buttons">
+  <a href="https://wa.me/917942964944?text=Hi%2C%20I%20am%20interested%20in%20your%20machines.%20Please%20share%20details." class="float-btn float-wa" target="_blank" title="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <a href="tel:+917942964944" class="float-btn float-call" title="Call Now">
+    <i class="fas fa-phone"></i>
+  </a>
+</div>
+
+<script>
+const products = [
+  {
+    name: "Line Polishing Machine for Granite",
+    price: "₹ 65,00,000",
+    unit: "Unit",
+    category: "polish",
+    badge: "Polishing",
+    img: "https://5.imimg.com/data5/SELLER/Default/2021/7/YM/NW/XC/78507994/electrically-operated-stone-line-polishing-machine-for-granite-250x250.jpeg",
+    specs: ["Fully Automatic", "Semi-Auto Available", "Mild Steel / Cast Iron"],
+  },
+  {
+    name: "5 Blade Pipe Base Granite Multi Cutter",
+    price: "₹ 18,50,000",
+    unit: "Piece",
+    category: "granite",
+    badge: "Granite",
+    img: "https://5.imimg.com/data5/SELLER/Default/2021/7/AE/IK/EM/78507994/5-blade-pipe-base-granite-multi-cutter-250x250.jpeg",
+    specs: ["12 Feet Cutting", "Model SBMT-5B-FAST", "Manufacturing Use"],
+  },
+  {
+    name: "Single Blade Granite Block Cutter",
+    price: "₹ 13,50,000",
+    unit: "Unit",
+    category: "granite",
+    badge: "Granite",
+    img: "https://5.imimg.com/data5/SELLER/Default/2021/7/OT/PR/MJ/78507994/single-blade-granite-block-cutter-250x250.jpeg",
+    specs: ["SBMT Brand", "1 Blade", "Color Coated Finish"],
+  },
+  {
+    name: "20 Feet Granite Single Cutter Machine",
+    price: "₹ 13,50,000",
+    unit: "Unit",
+    category: "granite",
+    badge: "Granite",
+    img: "https://5.imimg.com/data5/LB/GJ/GZ/SELLER-78507994/20-feet-440-v-three-phase-granite-single-cutter-machine-125x125.jpg",
+    specs: ["440V Three Phase", "20 Feet Length", "Powder Coat Available"],
+  },
+  {
+    name: "Granite Edge Cutting Machine (440V)",
+    price: "₹ 1,60,000",
+    unit: "Unit",
+    category: "granite",
+    badge: "Granite",
+    img: "https://5.imimg.com/data5/SELLER/Default/2021/7/WD/ZY/QA/78507994/440-v-three-phase-electrically-operated-granite-edge-cutting-machine-250x250.jpeg",
+    specs: ["Electric Powered", "440V Input", "Mild Steel Body"],
+  },
+  {
+    name: "8½ Foot Sandstone Cutting Machine",
+    price: "₹ 6,71,000",
+    unit: "Piece",
+    category: "sandstone",
+    badge: "Sandstone",
+    img: "https://5.imimg.com/data5/SELLER/Default/2021/7/ZF/KU/FO/78507994/sbmt-8-1-2-foot-sand-stone-cutting-machine-250x250.jpeg",
+    specs: ["Fully Automatic", "8.5 Foot Pillar", "Heavy Duty"],
+  },
+  {
+    name: "Single Pillar Sandstone Block Cutter",
+    price: "₹ 6,45,000",
+    unit: "Piece",
+    category: "sandstone",
+    badge: "Sandstone",
+    img: "https://5.imimg.com/data5/GS/OS/BG/SELLER-78507994/electrically-operated-sand-stone-block-cutting-machine-250x250.jpg",
+    specs: ["440V Three Phase", "Color Coated", "Mild Steel"],
+  },
+  {
+    name: "Wire Saw Machine",
+    price: "₹ 2,80,000",
+    unit: "Piece",
+    category: "other",
+    badge: "Wire Saw",
+    img: "https://5.imimg.com/data5/ANDROID/Default/2023/5/308688036/KG/KY/FQ/78507994/product-jpeg-250x250.jpg",
+    specs: ["40 HP Power", "Stone Cutting", "High Efficiency"],
+  },
+  {
+    name: "Gantry Crane (30×60 Foot Pillar Type)",
+    price: "₹ 8,00,000",
+    unit: "Piece",
+    category: "other",
+    badge: "Crane",
+    img: "https://5.imimg.com/data5/ANDROID/Default/2023/5/308684920/JV/NI/QG/78507994/product-jpeg-250x250.jpg",
+    specs: ["Automobile Industry", "30×60 Foot Span", "Heavy Lift"],
+  },
+];
+
+let currentFilter = 'all';
+
+function renderProducts(filter) {
+  const grid = document.getElementById('productsGrid');
+  const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+  grid.innerHTML = filtered.map(p => `
+    <div class="prod-card">
+      <div class="prod-img-wrap">
+        <img src="${p.img}" alt="${p.name}" onerror="this.style.background='#e8e3da';this.style.display='flex'">
+        <div class="prod-category-badge">${p.badge}</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">${p.name}</div>
+        <div class="prod-specs">
+          ${p.specs.map(s => `<span class="prod-spec-tag">${s}</span>`).join('')}
+        </div>
+        <div class="prod-price">${p.price} <span>/${p.unit}</span></div>
+        <div class="prod-actions">
+          <a href="#contact" class="btn-enquire"><i class="fas fa-envelope"></i> Enquire Now</a>
+          <a href="https://wa.me/917942964944?text=Hi%2C%20I%20am%20interested%20in%20${encodeURIComponent(p.name)}.%20Please%20share%20details." class="btn-wa" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function filterProducts(cat, btn) {
+  currentFilter = cat;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderProducts(cat);
+}
+
+function quickLead() {
+  const name = document.getElementById('ql-name').value.trim();
+  const phone = document.getElementById('ql-phone').value.trim();
+  if (!name || !phone) { alert('Please enter your name and phone number.'); return; }
+  document.getElementById('ql-success').style.display = 'block';
+  document.getElementById('ql-name').value = '';
+  document.getElementById('ql-phone').value = '';
+  const msg = `Hi, I am ${name} (${phone}). I am interested in your machines. Please contact me.`;
+  window.open(`https://wa.me/917942964944?text=${encodeURIComponent(msg)}`, '_blank');
+}
+
+function submitEnquiry() {
+  const name = document.getElementById('cf-name').value.trim();
+  const phone = document.getElementById('cf-phone').value.trim();
+  const email = document.getElementById('cf-email').value.trim();
+  const product = document.getElementById('cf-product').value;
+  const msg = document.getElementById('cf-msg').value.trim();
+  if (!name || !phone) { alert('Please fill in your name and phone number.'); return; }
+  document.getElementById('form-success').style.display = 'block';
+  const waMsg = `Hello, I am ${name} (${phone}${email ? ', '+email : ''}).%0AProduct: ${product || 'General Enquiry'}%0AMessage: ${msg || 'Please share pricing and details.'}`;
+  window.open(`https://wa.me/917942964944?text=${encodeURIComponent(`Hello, I am ${name} (${phone}). Product: ${product || 'General Enquiry'}. Message: ${msg || 'Please share pricing and details.'}`)}`, '_blank');
+}
+
+function toggleMenu() {
+  const links = document.querySelector('.nav-links');
+  links.style.display = links.style.display === 'flex' ? 'none' : 'flex';
+  links.style.flexDirection = 'column';
+  links.style.position = 'fixed';
+  links.style.top = '72px';
+  links.style.left = '0';
+  links.style.right = '0';
+  links.style.background = 'rgba(13,27,46,0.98)';
+  links.style.padding = '20px 5%';
+  links.style.gap = '20px';
+}
+
+// Fade in on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// Init
+renderProducts('all');
+</script>
+</body>
+</html>
